@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projektdokumentation – Lomalia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">
+    Zum Hauptinhalt springen
+</a>
+
+<header>
+    <nav aria-label="Hauptnavigation">
+
+        <a class="logo" href="index.html">lomalia.</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="index.html#funktionen">Funktionen</a></li>
+            <li><a href="index.html#preise">Preise</a></li>
+            <li><a href="about.html">Über uns</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+
+        <a class="button-primary nav-cta"
+           href="index.html#preise">
+            Lomalia kaufen
+        </a>
+
+    </nav>
+</header>
+
+<main id="main-content" class="content-page" tabindex="-1">
+
+    <h1>Projektdokumentation</h1>
+
+    <p>
+        Auf dieser Seite dokumentiere ich die Umsetzung des
+        Webshops im Rahmen der Lehrveranstaltung
+        Daten- und Informatikrecht an der TU Wien.
+    </p>
+
+    <section aria-labelledby="accessibility-tests">
+
+        <h2 id="accessibility-tests">
+            Aufgabe 1 – Barrierefreiheit
+        </h2>
+
+        <p>
+            Bei der Entwicklung der Website habe ich von Anfang
+            an auf die Anforderungen der WCAG 2.2 AA geachtet.
+            Die ersten automatisierten und manuellen Tests
+            der Startseite wurden am 01.12.2026 durchgeführt.
+        </p>
+
+        <h3>Umgesetzte Maßnahmen</h3>
+
+        <ul>
+            <li>Einheitliches Farbschema und einheitliche Typografie</li>
+            <li>Ausreichende Farbkontraste</li>
+            <li>Semantische HTML-Struktur</li>
+            <li>Logische Überschriftenhierarchie</li>
+            <li>Bedienbarkeit über die Tastatur</li>
+            <li>Sichtbare Fokusmarkierungen</li>
+            <li>Sprunglink zum Hauptinhalt</li>
+            <li>Responsive Darstellung</li>
+            <li>Skalierbare Schriftgrößen</li>
+            <li>Textliche Beschreibung des Diagramms für Screenreader</li>
+            <li>Kennzeichnung der aktuellen Seite in der Navigation</li>
+        </ul>
+
+        <h3>Automatisierte Tests</h3>
+
+        <p>
+            Für die automatisierte Überprüfung der Startseite
+            habe ich die Browser-Erweiterungen WAVE und
+            axe DevTools verwendet.
+        </p>
+
+        <ul>
+            <li>WAVE: 0 Fehler</li>
+            <li>WAVE: 0 Kontrastfehler</li>
+            <li>WAVE: 2 Hinweise</li>
+            <li>WAVE AIM Score: 10 von 10</li>
+            <li>axe DevTools (WCAG 2.2 AA): 0 automatisch erkannte Fehler</li>
+        </ul>
+
+        <div class="evidence-grid">
+
+            <figure class="test-evidence">
+                <img src="assets/documentation/accessibility/wave.png"
+                     alt="WAVE-Auswertung mit 0 Fehlern,
+                     0 Kontrastfehlern, 2 Hinweisen und
+                     einem AIM Score von 10 von 10."
+                     loading="lazy">
+                <figcaption>
+                    WAVE-Auswertung der Startseite vom 01.12.2026
+                </figcaption>
+            </figure>
+
+            <figure class="test-evidence">
+                <img src="assets/documentation/accessibility/axe.png"
+                     alt="axe DevTools mit 0 automatisch
+                     erkannten Fehlern beim Prüfstandard
+                     WCAG 2.2 AA."
+                     loading="lazy">
+                <figcaption>
+                    axe DevTools – WCAG 2.2 AA vom 01.12.2026
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <h3>Beurteilung der WAVE-Hinweise</h3>
+
+        <h4>Possible heading</h4>
+
+        <p>
+            Der Lomalia-Schriftzug innerhalb der Produktvorschau
+            wurde aufgrund seiner Größe und Formatierung als
+            mögliche Überschrift erkannt. Da es sich dabei um
+            einen Markenschriftzug und nicht um eine inhaltliche
+            Überschrift handelt, habe ich keine Änderung vorgenommen.
+        </p>
+
+        <h4>Redundant link</h4>
+
+        <p>
+            Sowohl das Logo als auch der Navigationspunkt
+            „Startseite“ führen zur selben Seite. Diese
+            Verlinkung habe ich bewusst beibehalten, da beide
+            Möglichkeiten der Navigation dienen.
+        </p>
+
+        <h3>Manuelle Tests</h3>
+
+        <p>
+            Zusätzlich zu den automatisierten Tests habe ich
+            die Website manuell auf verschiedene Aspekte
+            der Barrierefreiheit überprüft.
+        </p>
+
+        <ul>
+            <li>Tastaturbedienung: bestanden</li>
+            <li>Sprunglink zum Hauptinhalt: bestanden</li>
+            <li>Sichtbare Fokusmarkierungen: bestanden</li>
+            <li>Überprüfung auf verdeckte Fokusmarkierungen: bestanden</li>
+            <li>Vergrößerung auf 200 %: bestanden</li>
+            <li>Responsive Darstellung bei 320 CSS-Pixeln: bestanden</li>
+            <li>Überprüfung auf horizontales Scrollen: bestanden</li>
+            <li>Überprüfung der Textabstände: bestanden</li>
+            <li>Überprüfung der Klickflächen: bestanden</li>
+            <li>Überprüfung der Navigation und Verlinkungen: bestanden</li>
+            <li>VoiceOver-Navigation: bestanden</li>
+            <li>VoiceOver-Diagrammbeschreibung: bestanden</li>
+        </ul>
+
+        <div class="evidence-grid">
+
+            <figure class="test-evidence">
+                <img src="assets/documentation/accessibility/responsive-320.png"
+                     alt="Mobile Darstellung der Lomalia-Website
+                     bei einer Breite von 320 CSS-Pixeln."
+                     loading="lazy">
+                <figcaption>
+                    Responsive Darstellung bei 320 CSS-Pixeln
+                </figcaption>
+            </figure>
+
+            <figure class="test-evidence">
+                <img src="assets/documentation/accessibility/zoom-200.png"
+                     alt="Darstellung der Lomalia-Website
+                     bei einer Vergrößerung auf 200 Prozent."
+                     loading="lazy">
+                <figcaption>
+                    Überprüfung der Vergrößerung auf 200 %
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <h3>Verbesserungen während der Entwicklung</h3>
+
+        <p>
+            Bei der Überprüfung der mobilen Darstellung sind
+            kleinere Probleme bei der Beschriftung des Diagramms
+            und der Anordnung der Aufgabenliste aufgefallen.
+            Diese habe ich durch Anpassungen im CSS behoben.
+        </p>
+
+        <p>
+            Zusätzlich wurden die Stundenwerte oberhalb der
+            Balken ergänzt, damit die Informationen des
+            Diagramms auch unabhängig von der Balkenhöhe
+            verständlich sind.
+        </p>
+
+        <h3>Vorläufiges Ergebnis</h3>
+
+        <p>
+            Bei den bisherigen automatisierten und manuellen
+            Tests der Startseite wurden keine eindeutigen
+            Verstöße gegen die überprüften Anforderungen
+            festgestellt. Die beiden Hinweise von WAVE wurden
+            manuell überprüft und bewusst beibehalten.
+        </p>
+
+        <p>
+            Da sich der Webshop noch in Entwicklung befindet,
+            ist eine abschließende Beurteilung der vollständigen
+            WCAG-2.2-AA-Konformität noch nicht möglich.
+            Nach Fertigstellung aller Unterseiten und Funktionen
+            wird die gesamte Website erneut überprüft.
+        </p>
+
+        <p>
+            <a href="accessibility.html">
+                Zur Barrierefreiheitserklärung
+            </a>
+        </p>
+
+        <h3>Verwendete Prüfwerkzeuge und Grundlagen</h3>
+
+        <ul>
+            <li>
+                <a href="https://www.w3.org/TR/WCAG22/">
+                    Web Content Accessibility Guidelines 2.2
+                </a>
+            </li>
+            <li>
+                <a href="https://wave.webaim.org/">
+                    WAVE Web Accessibility Evaluation Tool
+                </a>
+            </li>
+            <li>
+                <a href="https://www.deque.com/axe/devtools/">
+                    axe DevTools
+                </a>
+            </li>
+            <li>Apple VoiceOver</li>
+            <li>Google Chrome DevTools</li>
+        </ul>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+            <a class="logo" href="index.html">lomalia.</a>
+            <p>Weniger Chaos. Mehr Fokus.</p>
+            <p>Dein digitaler Lernbegleiter.</p>
+        </div>
+
+        <div class="footer-column">
+            <h2>Produkt</h2>
+            <ul>
+                <li><a href="index.html#funktionen">Funktionen</a></li>
+                <li><a href="index.html#preise">Preise</a></li>
+                <li><a href="about.html">Über Lomalia</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h2>Rechtliches</h2>
+            <ul>
+                <li><a href="imprint.html">Impressum</a></li>
+                <li><a href="privacy.html">Datenschutzerklärung</a></li>
+                <li><a href="license.html">Softwarelizenz</a></li>
+                <li><a href="accessibility.html">Barrierefreiheit</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h2>Informationen</h2>
+            <ul>
+                <li>
+                    <a href="documentation.html" aria-current="page">
+                        Projektdokumentation
+                    </a>
+                </li>
+                <li>
+                    <a href="media.html">
+                        Medien- und Lizenznachweise
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Lomalia</p>
+        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>

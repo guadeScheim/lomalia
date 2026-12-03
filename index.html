@@ -9,6 +9,7 @@
 
   <title>Lomalia – Weniger Chaos. Mehr Fokus.</title>
 
+  <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -22,7 +23,7 @@
 <header>
   <nav aria-label="Hauptnavigation">
 
-    <a class="logo" href="index.html">lomalia.</a>
+    <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
     <ul class="nav-links">
       <li><a href="index.html" aria-current="page">Startseite</a></li>
@@ -30,6 +31,7 @@
       <li><a href="index.html#preise">Preise</a></li>
       <li><a href="about.html">Über uns</a></li>
       <li><a href="contact.html">Kontakt</a></li>
+      <li><a href="cart.html">Warenkorb</a></li>
     </ul>
 
     <a class="button-primary nav-cta"
@@ -40,36 +42,70 @@
   </nav>
 </header>
 
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
+
+
 
 <main id="main-content" tabindex="-1">
 
-  <section class="hero">
-    <p class="subtitle">Dein digitaler Lernbegleiter</p>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <p class="subtitle">Lernsoftware für Windows und macOS</p>
+        <h1 id="hero-title">Weniger Chaos.<br>Mehr Fokus.</h1>
+        <p class="hero-description">Plane dein Semester, sammle Aufgaben und Notizen und behalte deine Lernzeit im Blick.
+          Alles in einer Desktop-App, die auch offline funktioniert.</p>
+        <div class="hero-buttons">
+          <a class="button-primary" href="#preise">Lomalia entdecken</a>
+          <a class="button-secondary" href="#preview-title">Produkt ansehen</a>
+        </div>
+        <p class="hero-purchase">29,90 € einmalig · Nutzung ohne Benutzerkonto</p>
+      </div>
 
-    <h1>Weniger Chaos.<br>Mehr Fokus.</h1>
-
-    <p>
-      Organisiere deinen Lernalltag, plane deine Aufgaben
-      und erreiche deine Ziele – alles an einem Ort.
-    </p>
-
-    <div class="hero-buttons">
-      <a class="button-primary" href="#preise">
-        Jetzt starten
-      </a>
-
-      <a class="button-secondary" href="#funktionen">
-        Mehr erfahren
-      </a>
+      <div class="hero-preview">
+        <div class="focus-window">
+          <div class="focus-window-bar">
+            <img src="assets/media/lomalia-bildmarke.svg" alt="" width="24" height="24">
+            <span>Lomalia</span>
+          </div>
+          <div class="focus-window-body">
+            <div class="focus-session">
+              <h2>Fokus-Timer</h2>
+              <p class="focus-time"><span class="visually-hidden">Verbleibende Zeit: </span>25:00</p>
+              <p>Nächster Lernblock · Datenbanken</p>
+              <progress max="25" value="0" aria-label="Fortschritt im nächsten Lernblock">0 von 25 Minuten</progress>
+            </div>
+            <div class="focus-agenda">
+              <h3>Dein Lernplan</h3>
+              <dl>
+                <div><dt>Datenbanken wiederholen</dt><dd>09:00</dd></div>
+                <div><dt>Übungsblatt abgeben</dt><dd>11:30</dd></div>
+                <div><dt>Vorlesung nachbereiten</dt><dd>14:00</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <p class="focus-caption">Produkteinblick mit Beispieldaten</p>
+      </div>
     </div>
   </section>
 
   <section class="product-preview" aria-labelledby="preview-title">
 
-    <p class="subtitle">Ein Blick in die Software</p>
-
     <h2 id="preview-title">
-      Dein Studium. Alles an einem Ort.
+      Dein Lernalltag im Überblick
     </h2>
 
     <p class="section-description">
@@ -77,7 +113,7 @@
       jederzeit im Überblick.
     </p>
 
-    <div class="dashboard">
+    <div class="dashboard" data-scroll-motion>
 
       <div class="dashboard-topbar">
         <div class="window-dots" aria-hidden="true">
@@ -232,61 +268,61 @@
     </div>
 
     <p class="preview-caption">
-      Beispielhafte Darstellung der Lomalia-Software mit fiktiven Daten.
+      Lomalia-Dashboard mit Beispieldaten.
     </p>
+
+    <figure class="workflow-preview" data-scroll-motion>
+      <img src="assets/media/lernablauf.svg" alt="" width="800" height="360" loading="lazy">
+      <figcaption>Mit Lomalia einen Lernblock planen, mit dem Timer fokussiert lernen und
+        anschließend die Lernzeit auswerten.</figcaption>
+    </figure>
 
   </section>
 
 
   <section id="funktionen">
 
-    <p class="subtitle section-eyebrow">Deine Möglichkeiten</p>
-
-    <h2>Alles, was du zum Lernen brauchst.</h2>
-
-    <p class="section-description">
-      Weniger organisieren. Mehr erreichen.
-    </p>
+    <h2>Funktionen für dein Studium</h2>
 
     <div class="feature-grid">
 
-      <article class="feature-card">
-        <span class="feature-number" aria-hidden="true">01</span>
+      <article class="feature-card" data-scroll-motion>
+        <span class="feature-icon"><img src="assets/media/icon-lernplanung.svg" alt="" width="24" height="24"></span>
         <h3>Lernplanung</h3>
         <p>Erstelle individuelle Lernpläne und behalte
           deine Termine im Blick.</p>
       </article>
 
-      <article class="feature-card">
-        <span class="feature-number" aria-hidden="true">02</span>
+      <article class="feature-card" data-scroll-motion>
+        <span class="feature-icon"><img src="assets/media/icon-aufgaben.svg" alt="" width="24" height="24"></span>
         <h3>Aufgabenverwaltung</h3>
         <p>Organisiere deine Aufgaben, Deadlines
           und Prioritäten.</p>
       </article>
 
-      <article class="feature-card">
-        <span class="feature-number" aria-hidden="true">03</span>
+      <article class="feature-card" data-scroll-motion>
+        <span class="feature-icon"><img src="assets/media/icon-fortschritt.svg" alt="" width="24" height="24"></span>
         <h3>Lernfortschritt</h3>
         <p>Analysiere deine Lernzeiten und erreiche
           deine persönlichen Ziele.</p>
       </article>
 
-      <article class="feature-card">
-        <span class="feature-number" aria-hidden="true">04</span>
+      <article class="feature-card" data-scroll-motion>
+        <span class="feature-icon"><img src="assets/media/icon-notizen.svg" alt="" width="24" height="24"></span>
         <h3>Digitale Notizen</h3>
         <p>Sammle deine Lernunterlagen und Gedanken
           an einem Ort.</p>
       </article>
 
-      <article class="feature-card">
-        <span class="feature-number" aria-hidden="true">05</span>
+      <article class="feature-card" data-scroll-motion>
+        <span class="feature-icon"><img src="assets/media/icon-fokus.svg" alt="" width="24" height="24"></span>
         <h3>Fokus-Timer</h3>
         <p>Lerne konzentriert mit individuellen
           Lern- und Pausenzeiten.</p>
       </article>
 
-      <article class="feature-card">
-        <span class="feature-number" aria-hidden="true">06</span>
+      <article class="feature-card" data-scroll-motion>
+        <span class="feature-icon"><img src="assets/media/icon-pruefung.svg" alt="" width="24" height="24"></span>
         <h3>Prüfungsvorbereitung</h3>
         <p>Plane deine Prüfungen und strukturiere
           deine Lerninhalte.</p>
@@ -300,55 +336,28 @@
 
   <section id="preise" aria-labelledby="pricing-title">
 
-    <p class="subtitle">Einmal kaufen. Dauerhaft nutzen.</p>
+    <h2 id="pricing-title">Lizenz und Preis</h2>
 
-    <h2 id="pricing-title">Dein Lernen. Deine Freiheit.</h2>
-
-    <p class="section-description">
-      Keine Abos. Keine versteckten Kosten.
-      Alle Funktionen in einer Software.
-    </p>
-
-    <article class="pricing-card">
-
-      <h3>Lomalia</h3>
-
-      <p class="pricing-description">
-        Dein kompletter digitaler Lernbegleiter.
-      </p>
-
-      <div class="price">
-        <strong>29,90 €</strong>
-        <span>einmalig</span>
+    <article class="pricing-card" data-scroll-motion>
+      <div class="pricing-details">
+        <h3>Lomalia für Desktop</h3>
+        <p class="pricing-description">Eine Lizenz für die unbefristete Nutzung der erworbenen Version.</p>
+        <ul class="pricing-features">
+          <li>Für Windows und macOS</li>
+          <li>Offline nutzbar mit lokaler Datenspeicherung</li>
+          <li>Alle Funktionen freigeschaltet</li>
+          <li>Kostenlose Fehlerbehebungen für die erworbene Version</li>
+        </ul>
+        <p class="pricing-license"><a href="license.html">Software-Lizenzbedingungen</a></p>
       </div>
-
-      <p class="tax-info">
-        Inkl. gesetzlicher Umsatzsteuer
-      </p>
-
-      <hr>
-
-      <ul class="pricing-features">
-        <li>Alle Funktionen freigeschaltet</li>
-        <li>Unbefristete Nutzung der erworbenen Version</li>
-        <li>Für Windows und macOS</li>
-        <li>Offline nutzbar</li>
-        <li>Lokale Datenspeicherung</li>
-        <li>Kein Benutzerkonto erforderlich</li>
-        <li>Kostenlose Fehlerbehebungen</li>
-        <li>Keine laufenden Kosten</li>
-      </ul>
-
-      <button class="button-primary purchase-button"
-              type="button" disabled>
-        Jetzt kaufen
-      </button>
-
-      <p class="purchase-info">
-        Der Bestellprozess steht in dieser Vorschau
-        noch nicht zur Verfügung.
-      </p>
-
+      <div class="pricing-offer">
+        <div class="price">
+          <strong>29,90 €</strong>
+          <span>einmalig</span>
+        </div>
+        <p class="tax-info">Inkl. gesetzlicher Umsatzsteuer. Digitaler Download ohne Versandkosten.</p>
+        <a class="button-primary purchase-button" href="cart.html?add=lomalia">In den Warenkorb</a>
+      </div>
     </article>
 
   </section>
@@ -398,7 +407,7 @@
 
   <div class="footer-bottom">
     <p>&copy; 2026 Lomalia</p>
-    <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+    <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
   </div>
 
 </footer>

@@ -7,6 +7,7 @@
 
   <title>Über uns – Lomalia</title>
 
+  <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
   <nav aria-label="Hauptnavigation">
 
-    <a class="logo" href="index.html">lomalia.</a>
+    <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
     <ul class="nav-links">
       <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
       <li><a href="index.html#preise">Preise</a></li>
       <li><a href="about.html" aria-current="page">Über uns</a></li>
       <li><a href="contact.html">Kontakt</a></li>
+      <li><a href="cart.html">Warenkorb</a></li>
     </ul>
 
     <a class="button-primary nav-cta"
@@ -37,13 +39,63 @@
   </nav>
 </header>
 
-<main id="main-content" class="content-page" tabindex="-1">
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
 
-  <h1>Über uns</h1>
 
-  <p>Diese Seite befindet sich derzeit im Aufbau.</p>
+<main id="main-content" class="content-page company-page" tabindex="-1">
 
-  <a href="index.html">Zurück zur Startseite</a>
+  <h1>Über Lomalia</h1>
+  <p>Lomalia richtet sich an Studierende, die Lernpläne, Aufgaben und Notizen an einem Ort organisieren möchten.
+    Mit dem Fokus-Timer kannst du Lernblöcke und Pausen planen. Die Desktop-App ist für die Offline-Nutzung
+    unter Windows und macOS konzipiert.</p>
+
+  <section class="company-profile" aria-labelledby="standort">
+    <h2 id="standort">Lomalia Software GmbH</h2>
+    <p>Unser Team arbeitet in Wien an Lern- und Produktivitätssoftware für Studierende.</p>
+    <p><a href="contact.html">Kontakt aufnehmen</a> · <a href="imprint.html">Unternehmensangaben</a></p>
+  </section>
+
+  <section aria-labelledby="markenformen">
+    <h2 id="markenformen">Die Lomalia-Marke</h2>
+    <dl class="brand-forms">
+      <div>
+        <dt>Wortmarke</dt>
+        <dd><strong class="word-mark">Lomalia</strong>
+          <p>Der Name kennzeichnet die Lern- und Produktivitätssoftware unabhängig von der Schreibgestaltung.</p>
+        </dd>
+      </div>
+      <div>
+        <dt>Bildmarke</dt>
+        <dd><img src="assets/media/lomalia-bildmarke.svg" width="96" height="96"
+            alt="Drei violette Flächen bilden ein gefaltetes L.">
+          <p>Das gefaltete L erinnert an übereinanderliegende Blattkanten und steht als eigenständiges Zeichen ohne Schriftzug.</p>
+        </dd>
+      </div>
+      <div>
+        <dt>Klangmarke</dt>
+        <dd>
+          <audio controls preload="none" aria-label="Lomalia-Klangmarke"
+            aria-describedby="klangbeschreibung" src="assets/media/lomalia-klangmarke.wav"></audio>
+          <p id="klangbeschreibung">Vier helle, glockenartige Töne: E5, G5, D5 und ein länger ausklingendes H5.
+            Dauer: 2,2 Sekunden. <a href="assets/media/lomalia-klangmarke.wav" download>Klangmarke als WAV herunterladen</a>.</p>
+        </dd>
+      </div>
+    </dl>
+    <p>Alle drei Zeichen sind für herunterladbare Lern- und Produktivitätssoftware der Nizza-Klasse 9 vorgesehen.
+      <a href="documentation.html#aufgabe-3">Details zu den Markenentwürfen und zur Recherche</a>.</p>
+  </section>
 
 </main>
 
@@ -89,7 +141,7 @@
 
   <div class="footer-bottom">
     <p>&copy; 2026 Lomalia</p>
-    <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+    <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
   </div>
 
 </footer>

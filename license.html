@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Softwarelizenz - Lomalia</title>
+    <title>Software-Lizenzbedingungen – Lomalia</title>
 
+    <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
     <nav aria-label="Hauptnavigation">
 
-        <a class="logo" href="index.html">lomalia.</a>
+        <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
         <ul class="nav-links">
             <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
             <li><a href="index.html#preise">Preise</a></li>
             <li><a href="about.html">Über uns</a></li>
             <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="cart.html">Warenkorb</a></li>
         </ul>
 
         <a class="button-primary nav-cta"
@@ -37,13 +39,109 @@
     </nav>
 </header>
 
-<main id="main-content" class="content-page" tabindex="-1">
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
 
-    <h1>Softwarelizenz</h1>
 
-    <p>Diese Seite befindet sich derzeit im Aufbau.</p>
+<main id="main-content" class="content-page legal-page legal-hub" tabindex="-1">
 
-    <a href="index.html">Zurück zur Startseite</a>
+    <div class="legal-heading">
+        <h1>Software-Lizenzbedingungen</h1>
+    </div>
+    <div class="legal-layout">
+        <nav class="legal-nav" aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="imprint.html">Impressum</a></li>
+                <li><a href="privacy.html">Datenschutzerklärung</a></li>
+                <li><a href="license.html" aria-current="page">Lizenzbedingungen</a></li>
+                <li><a href="accessibility.html">Barrierefreiheit</a></li>
+                <li><a href="media.html">Mediennachweise</a></li>
+            </ul>
+        </nav>
+        <div class="legal-content">
+            <p class="legal-note">Stand: <time datetime="2026-12-03">3. Dezember 2026</time></p>
+
+            <section aria-labelledby="vertragsgegenstand">
+                <h2 id="vertragsgegenstand">Vertragsgegenstand und Kaufpreis</h2>
+                <p>Die <a href="imprint.html">Lomalia Software GmbH</a> ist Lizenzgeberin der Lomalia-Desktop-App.
+                    Gegenstand des Kaufs ist die digitale Bereitstellung der im Angebot beschriebenen
+                    Software für Windows und macOS samt dem Recht, die erworbene Version zu nutzen.
+                    Die Software ist als Download vorgesehen.</p>
+                <p>Der Einmalpreis beträgt 29,90 € einschließlich gesetzlicher Umsatzsteuer.
+                    Für die digitale Bereitstellung fallen keine Versandkosten an.</p>
+            </section>
+
+            <section aria-labelledby="nutzungsrechte">
+                <h2 id="nutzungsrechte">Nutzungsrecht, Installation und Gerätewechsel</h2>
+                <p>Die Lizenz gilt für eine Person. Die kaufende Person erhält ein einfaches,
+                    zeitlich unbefristetes Nutzungsrecht an der erworbenen Version. Sie darf die Software
+                    auf ihren eigenen unterstützten Geräten installieren und für ihre eigene Lern- und
+                    Arbeitsorganisation nutzen. Die Software funktioniert offline und setzt kein Benutzerkonto voraus.</p>
+                <p>Bei einem Gerätewechsel darf die kaufende Person die Software erneut installieren.
+                    Gesetzliche Rechte zur bestimmungsgemäßen Nutzung und zur Anfertigung notwendiger
+                    Sicherungskopien nach § 40d UrhG bleiben bestehen.</p>
+            </section>
+
+            <section aria-labelledby="vorbehaltene-rechte">
+                <h2 id="vorbehaltene-rechte">Urheberrecht und Weitergabe</h2>
+                <p>Die Rechte am Programmcode, an der Gestaltung und an den mitgelieferten Inhalten verbleiben
+                    bei der Lizenzgeberin oder den jeweiligen Rechteinhabern. Die Lizenz umfasst keine
+                    Unterlizenzierung und keine öffentliche Bereitstellung von Programmkopien, etwa über
+                    Download-Portale. Gesetzlich zulässige Nutzungen und Weitergaben bleiben unberührt.</p>
+                <p>Eigene Lernpläne, Notizen und sonstige von der kaufenden Person eingegebene Inhalte
+                    bleiben unter ihrer Kontrolle. Die Software speichert sie lokal auf dem jeweiligen Gerät.</p>
+            </section>
+
+            <section aria-labelledby="aktualisierungen">
+                <h2 id="aktualisierungen">Fehlerkorrekturen und Aktualisierungen</h2>
+                <p>Lomalia stellt Fehlerkorrekturen für die erworbene Version kostenlos bereit.
+                    Eigenständig vermarktete Nachfolgeversionen gehören grundsätzlich nicht zum Leistungsumfang
+                    der Einmalkauf-Lizenz. Gesetzliche Aktualisierungspflichten bleiben davon unberührt.</p>
+                <p>Gegenüber Verbraucher:innen stellt Lomalia notwendige Aktualisierungen, einschließlich
+                    Sicherheitsupdates, für den gesetzlich vorgesehenen Zeitraum bereit und informiert über
+                    deren Verfügbarkeit. Bei einer einmaligen Bereitstellung richtet sich dieser Zeitraum
+                    nach dem, was anhand von Art, Zweck und Umständen des Angebots vernünftigerweise
+                    erwartet werden kann (§ 7 VGG).</p>
+            </section>
+
+            <section aria-labelledby="gewaehrleistung">
+                <h2 id="gewaehrleistung">Gewährleistung bei Mängeln</h2>
+                <p>Für Mängel gelten die gesetzlichen Gewährleistungsrechte. Verbraucher:innen können die
+                    Herstellung des mangelfreien Zustands verlangen. Unter den gesetzlichen Voraussetzungen
+                    kommen auch Preisminderung oder Vertragsauflösung in Betracht.</p>
+            </section>
+
+            <section aria-labelledby="ruecktritt">
+                <h2 id="ruecktritt">Rücktritt bei digitalen Inhalten</h2>
+                <p>Verbraucher:innen können von einem online abgeschlossenen Vertrag grundsätzlich
+                    binnen 14 Tagen ab Vertragsabschluss zurücktreten. Beginnt die Bereitstellung des
+                    Downloads vor Ablauf der Frist, erlischt das Rücktrittsrecht nur unter den
+                    Voraussetzungen des § 18 Abs. 1 Z 11 FAGG. Dazu gehören die vorherige ausdrückliche
+                    Zustimmung zum vorzeitigen Beginn, die Bestätigung der Kenntnis vom Verlust des
+                    Rücktrittsrechts und die gesetzlich erforderliche Vertragsbestätigung.</p>
+            </section>
+
+            <section aria-labelledby="haftung">
+                <h2 id="haftung">Haftung</h2>
+                <p>Bei leicht fahrlässigen Verletzungen untergeordneter Nebenpflichten ist die Haftung für
+                    Sach- und Vermögensschäden ausgeschlossen. Die Beschränkung erfasst keine Pflichten,
+                    die für die vertragsgemäße Bereitstellung und Nutzung der Software wesentlich sind.</p>
+                <p>Für Personenschäden, Vorsatz, grobe Fahrlässigkeit und Fälle zwingender Haftung gelten
+                    die gesetzlichen Vorschriften. Ansprüche aus der gesetzlichen Gewährleistung bleiben unberührt.</p>
+            </section>
+        </div>
+    </div>
 
 </main>
 
@@ -72,7 +170,7 @@
             <ul>
                 <li><a href="imprint.html">Impressum</a></li>
                 <li><a href="privacy.html">Datenschutzerklärung</a></li>
-                <li><a href="license.html">Softwarelizenz</a></li>
+                <li><a href="license.html" aria-current="page">Softwarelizenz</a></li>
                 <li><a href="accessibility.html">Barrierefreiheit</a></li>
             </ul>
         </div>
@@ -89,7 +187,7 @@
 
     <div class="footer-bottom">
         <p>&copy; 2026 Lomalia</p>
-        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+        <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
     </div>
 
 </footer>

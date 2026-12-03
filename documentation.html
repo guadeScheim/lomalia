@@ -7,6 +7,7 @@
 
     <title>Projektdokumentation – Lomalia</title>
 
+    <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
     <nav aria-label="Hauptnavigation">
 
-        <a class="logo" href="index.html">lomalia.</a>
+        <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
         <ul class="nav-links">
             <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
             <li><a href="index.html#preise">Preise</a></li>
             <li><a href="about.html">Über uns</a></li>
             <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="cart.html">Warenkorb</a></li>
         </ul>
 
         <a class="button-primary nav-cta"
@@ -37,6 +39,21 @@
     </nav>
 </header>
 
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
+
+
 <main id="main-content" class="content-page" tabindex="-1">
 
     <h1>Projektdokumentation</h1>
@@ -46,6 +63,15 @@
         Webshops im Rahmen der Lehrveranstaltung
         Daten- und Informatikrecht an der TU Wien.
     </p>
+
+    <section aria-labelledby="aufgabe-0">
+        <h2 id="aufgabe-0">Aufgabe 0 – Unternehmen und Produkt</h2>
+        <p>Die Lomalia Software GmbH ist als Wiener Start-up mit drei Mitarbeitenden konzipiert.
+            Das Team deckt Entwicklung, Produktgestaltung und Kundensupport ab.
+            Lomalia richtet sich vor allem an Studierende, die ihre Lernpläne, Aufgaben, Notizen und
+            Fokuszeiten in einer offline nutzbaren Anwendung für Windows und macOS organisieren möchten.
+            Die Lizenz für die erworbene Version kostet einmalig 29,90 €.</p>
+    </section>
 
     <section aria-labelledby="accessibility-tests">
 
@@ -92,31 +118,9 @@
             <li>axe DevTools (WCAG 2.2 AA): 0 automatisch erkannte Fehler</li>
         </ul>
 
-        <div class="evidence-grid">
-
-            <figure class="test-evidence">
-                <img src="assets/documentation/accessibility/wave.png"
-                     alt="WAVE-Auswertung mit 0 Fehlern,
-                     0 Kontrastfehlern, 2 Hinweisen und
-                     einem AIM Score von 10 von 10."
-                     loading="lazy">
-                <figcaption>
-                    WAVE-Auswertung der Startseite vom 01.12.2026
-                </figcaption>
-            </figure>
-
-            <figure class="test-evidence">
-                <img src="assets/documentation/accessibility/axe.png"
-                     alt="axe DevTools mit 0 automatisch
-                     erkannten Fehlern beim Prüfstandard
-                     WCAG 2.2 AA."
-                     loading="lazy">
-                <figcaption>
-                    axe DevTools – WCAG 2.2 AA vom 01.12.2026
-                </figcaption>
-            </figure>
-
-        </div>
+        <p>Der erneute Scan am 3. Dezember 2026 bestätigte den Befund.
+            WAVE zeigte 0 Fehler, 0 Kontrastfehler, 2 Hinweise und einen AIM Score von 10 von 10.
+            axe DevTools zeigte beim Prüfprofil WCAG 2.2 AA 0 automatisch erkannte Probleme.</p>
 
         <h3>Beurteilung der WAVE-Hinweise</h3>
 
@@ -226,6 +230,17 @@
             </a>
         </p>
 
+        <h3>Erneute Prüfung am 3. Dezember 2026</h3>
+        <p>Alle zehn Seiten wurden in Safari bei Ansichtsbreiten von 320 und 1024 CSS-Pixeln
+            geladen, einschließlich des gefüllten Warenkorbs. In den 20 geprüften Ansichten
+            trat kein horizontaler Überlauf auf. axe-core meldete für die aktivierten
+            WCAG-A- und AA-Regeln keine Verstöße. Die Ergebnisse beziehen sich auf die
+            geprüften Seitenzustände und die automatisiert messbaren Kriterien.</p>
+
+        <p>Beim ergänzenden manuellen Tastaturtest am 3. Dezember 2026 konnten
+            Hauptnavigation, Cookie-Banner, Warenkorb und Kontaktformular mit der Tastatur
+            bedient werden. Für diesen Durchlauf wurden keine Probleme gemeldet.</p>
+
         <h3>Verwendete Prüfwerkzeuge und Grundlagen</h3>
 
         <ul>
@@ -248,6 +263,98 @@
             <li>Google Chrome DevTools</li>
         </ul>
 
+    </section>
+
+
+    <section aria-labelledby="aufgabe-2">
+        <h2 id="aufgabe-2">Aufgabe 2 – Urheberrecht</h2>
+        <p>Die <a href="media.html">Medien- und Lizenznachweise</a> dokumentieren Herkunft,
+            Erstellung, Einsatz und Nutzungsgrundlage der Medien sowie die Lizenz der lokal eingebundenen Schrift.</p>
+    </section>
+
+    <section aria-labelledby="aufgabe-3">
+        <h2 id="aufgabe-3">Aufgabe 3 – Marke</h2>
+        <p>Für das Projekt wurden die Wortmarke „Lomalia“, das gefaltete L als Bildmarke und
+            eine viertönige Klangmarke entworfen. Alle drei sind <a href="about.html#markenformen">auf „Über uns“ dokumentiert</a>.
+            Das geplante Schutzgebiet ist Österreich. Für die konzipierte herunterladbare
+            Desktop-Software steht Nizza-Klasse 9 im Vordergrund.
+            <a href="https://nclpub.wipo.int/enfr/pdf-download.pdf?classNumber=9&amp;dateInForce=20260101&amp;lang=en&amp;tab=&amp;viewMode=flat">Nizza-Klasse 9 (WIPO)</a>.</p>
+
+        <h3>Namensrecherche vom 1. Dezember 2026</h3>
+        <ul>
+            <li><a href="https://see-ip.patentamt.at/">see.ip</a> –
+                je 0 Treffer für Lomalia, Lomali, Lomelia, Lomaliya und Lomalla, 14 Treffer für Malia.</li>
+            <li><a href="https://www.tmdn.org/tmview/">TMview</a> –
+                allgemeine Suche nach „Lomalia“ weltweit 3 Treffer, mit Filter EU 0 Treffer.</li>
+            <li>Unscharfe Suche in den Klassen 9, 41 und 42 – EU 33 Treffer, AT 0 Treffer,
+                AT/EM/WO 2 Treffer. „Lomali“ als Wortanfang ergab für AT/EM/WO 0 Treffer.
+                Die Wortsuche nach „Malia“ ergab mit denselben Filtern 1 Treffer.</li>
+            <li>Die ergänzende Websuche fand den Namen im Bekleidungsbereich, für eine Ferienunterkunft
+                und für einen japanischen Friseursalon mit Terminbuchungs-App.</li>
+        </ul>
+        <p>„Omalia“ ist laut damaliger Recherche eine französische nationale Marke in den Klassen
+            9, 38, 42 und 44. Die Namensähnlichkeit und die Überschneidung im Softwarebereich
+            machen den Treffer besonders für eine Nutzung in Frankreich relevant. Aus dem
+            französischen Registertreffer allein lässt sich kein Schutz für Österreich ableiten.</p>
+        <p>Die dokumentierte Namensrecherche ergab keinen eindeutigen Konflikt für das
+            österreichische Lehrprojekt. Sie bildet den damaligen Suchstand ab.</p>
+
+        <h3 id="bildmarkenrecherche">Bildmarkenrecherche in TMview</h3>
+        <p>Für die Bildsuche wurde das gefaltete violette L als PNG hochgeladen.
+            Die Suche enthielt keinen Markennamen. TMview zeigte im ersten Lauf 985 Treffer.
+            Bei einer weiteren Suche mit Nizza-Klasse 9 wurden 325 Treffer abgelesen.
+            Für den Suchlauf mit Schutzgebiet Österreich, Klasse 9 und den Ämtern AT, EM und WO
+            wurden 511 Treffer abgelesen. Der unten gezeigte Ausschnitt belegt die Filter des
+            letzten Laufs. Die unterschiedlichen Trefferzahlen lassen sich anhand der
+            vorhandenen Ausschnitte nicht weiter erklären.</p>
+        <figure class="test-evidence">
+            <img src="assets/documentation/trademark/tmview-bildsuche-filter.png"
+                 width="1566" height="108" loading="lazy"
+                 alt="TMview-Suchleiste mit der Lomalia-Bildmarke.">
+            <figcaption>Aktive TMview-Filter: Schutzgebiet Österreich (AT), Nizza-Klasse 9
+                und Markenämter AT, EM, WO.</figcaption>
+        </figure>
+        <p>Die gesichteten Treffer enthielten unter anderem violette geometrische Zeichen
+            und kantige Buchstabenmotive. Bei einzelnen Zeichen ähnelt die Farbgebung
+            oder die Anordnung schräger Flächen dem Lomalia-Zeichen. Die sichtbaren Beispiele
+            zeigen dabei auch andere Silhouetten, etwa ein S, ein e oder eine geschlossene
+            Würfelform. Die Sichtung war stichprobenartig und umfasste keine vollständige
+            Prüfung aller Warenverzeichnisse.</p>
+        <p>Die Klangmarke wird als Entwurf vorgestellt. Für sie wurde keine gesonderte Registerrecherche
+            durchgeführt. Die dokumentierten Suchläufe liefern keine abschließende Markenfreigabe.
+            <a href="https://www.patentamt.at/schutz-anmelden/marken-anmelden/marke-national">Österreichisches Patentamt zur nationalen Marke</a>.</p>
+    </section>
+
+    <section aria-labelledby="aufgabe-4">
+        <h2 id="aufgabe-4">Aufgabe 4 – Lizenz</h2>
+        <p>Die <a href="license.html">Softwarelizenz</a> regelt im Modell des Einmalkaufs den
+            Nutzungsumfang, die vorbehaltenen Rechte sowie Aktualisierungen und Haftung.</p>
+    </section>
+
+    <section aria-labelledby="aufgabe-5">
+        <h2 id="aufgabe-5">Aufgabe 5 – Datenschutz</h2>
+        <p>Die <a href="privacy.html">Datenschutzerklärung</a> beschreibt das Hosting und die Betroffenenrechte. Sie dokumentiert außerdem die Testbestellung, das Kontaktformular,
+            den Warenkorbspeicher und die optionale lokale Reichweitenanalyse mit widerrufbarer Einwilligung.</p>
+        <h3 id="hosting-nachweis">Hosting und Zugriffsprotokolle</h3>
+        <p>GitHub Pages stellt die Website bereit. Laut Anbieter wird die IP-Adresse zu
+            Sicherheitszwecken protokolliert und gespeichert. Die Pages-Dokumentation nennt
+            dafür keine konkrete Speicherdauer.</p>
+        <ul>
+            <li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages und IP-Protokollierung</a></li>
+            <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzhinweise des Anbieters zu Aufbewahrung und internationalen Übermittlungen</a></li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="aufgabe-6">
+        <h2 id="aufgabe-6">Aufgabe 6 – Gewerbe</h2>
+        <p>Das <a href="imprint.html">Impressum</a> nennt Firma, Sitz, fiktive Anschrift,
+            Medieninhaber, Herausgeber, Unternehmensgegenstand und grundlegende Richtung des Angebots.
+            Die <a href="contact.html">Kontaktseite</a> simuliert die Kontaktaufnahme im Browser.</p>
+        <ul>
+            <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10000719&amp;Paragraf=24">§ 24 Mediengesetz</a></li>
+            <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10000719&amp;Paragraf=25">§ 25 Mediengesetz</a></li>
+            <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20001703&amp;Paragraf=5">§ 5 E-Commerce-Gesetz</a></li>
+        </ul>
     </section>
 
 </main>
@@ -302,7 +409,7 @@
 
     <div class="footer-bottom">
         <p>&copy; 2026 Lomalia</p>
-        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+        <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
     </div>
 
 </footer>

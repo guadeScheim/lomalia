@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Datenchutz – Lomalia</title>
+    <title>Datenschutzerklärung – Lomalia</title>
 
+    <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
     <nav aria-label="Hauptnavigation">
 
-        <a class="logo" href="index.html">lomalia.</a>
+        <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
         <ul class="nav-links">
             <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
             <li><a href="index.html#preise">Preise</a></li>
             <li><a href="about.html">Über uns</a></li>
             <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="cart.html">Warenkorb</a></li>
         </ul>
 
         <a class="button-primary nav-cta"
@@ -37,13 +39,102 @@
     </nav>
 </header>
 
-<main id="main-content" class="content-page" tabindex="-1">
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
 
-    <h1>Datenschutz</h1>
 
-    <p>Diese Seite befindet sich derzeit im Aufbau.</p>
+<main id="main-content" class="content-page legal-page legal-hub" tabindex="-1">
 
-    <a href="index.html">Zurück zur Startseite</a>
+    <div class="legal-heading">
+        <h1>Datenschutzerklärung</h1>
+    </div>
+    <div class="legal-layout">
+        <nav class="legal-nav" aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="imprint.html">Impressum</a></li>
+                <li><a href="privacy.html" aria-current="page">Datenschutzerklärung</a></li>
+                <li><a href="license.html">Lizenzbedingungen</a></li>
+                <li><a href="accessibility.html">Barrierefreiheit</a></li>
+                <li><a href="media.html">Mediennachweise</a></li>
+            </ul>
+        </nav>
+        <div class="legal-content">
+            <p class="legal-note">Stand: <time datetime="2026-12-03">3. Dezember 2026</time></p>
+
+            <section aria-labelledby="betreiber">
+                <h2 id="betreiber">Anbieter und Kontakt</h2>
+                <p>Lomalia Software GmbH, Musterweg 12, 1040 Wien, Österreich.
+                    Hinweise zur Erreichbarkeit findest du im <a href="imprint.html">Impressum</a>.</p>
+            </section>
+
+            <section aria-labelledby="hosting">
+                <h2 id="hosting">Bereitstellung der Website</h2>
+                <p>Beim Aufruf der Website erhält der Hosting-Anbieter deine IP-Adresse und protokolliert sie
+                    zu Sicherheitszwecken. Unser berechtigtes Interesse besteht darin, die Website bereitzustellen
+                    und ihren sicheren Betrieb zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO).</p>
+                <p>Lomalia führt keine eigenen Zugriffsprotokolle. Informationen zum Anbieter, zur Aufbewahrung
+                    und zu möglichen internationalen Übermittlungen findest du unter
+                    <a href="documentation.html#hosting-nachweis">Hosting-Informationen</a>.</p>
+            </section>
+
+            <section aria-labelledby="shopprozesse">
+                <h2 id="shopprozesse">Warenkorb und Bestellung</h2>
+                <p>Dein Browser speichert im Sitzungsspeicher des Tabs, ob eine Lomalia-Lizenz im
+                    <a href="cart.html">Warenkorb</a> liegt. Die Speicherung hält den Warenkorb beim Seitenwechsel
+                    verfügbar und ist für seine Funktion erforderlich (§ 165 Abs. 3 TKG 2021). Der Eintrag
+                    wird beim Entfernen der Lizenz oder beim Abschluss der Bestellung gelöscht.</p>
+                <p>Das Bestellformular prüft Name, E-Mail-Adresse und Rechnungsanschrift im Browser und setzt
+                    die Felder nach dem Abschicken zurück. Lomalia speichert und übermittelt die Angaben nicht.
+                    Es werden keine Zahlungsdaten erhoben.</p>
+            </section>
+
+            <section aria-labelledby="kontaktverarbeitung">
+                <h2 id="kontaktverarbeitung">Kontaktformular</h2>
+                <p>Das <a href="contact.html">Kontaktformular</a> prüft E-Mail-Adresse, Thema und Nachricht
+                    im Browser. Die Eingaben werden nach dem Abschicken zurückgesetzt. Der Shop speichert
+                    und versendet sie nicht.</p>
+            </section>
+
+            <section aria-labelledby="cookies">
+                <h2 id="cookies">Cookies und Reichweitenmessung</h2>
+                <p>Lomalia setzt keine eigenen HTTP-Cookies. Die <a href="#cookies" data-consent-settings>Cookie-Einstellungen</a>
+                    werden im Sitzungsspeicher des Tabs gespeichert.</p>
+                <p>Mit deiner Einwilligung zählt der Shop Seitenaufrufe im aktuellen Tab (§ 165 Abs. 3 TKG 2021
+                    und, soweit personenbezogene Daten betroffen sind, Art. 6 Abs. 1 lit. a DSGVO). Der Zähler
+                    wird ohne Nutzer-ID geführt und bleibt im Browser. Es erfolgt keine Übermittlung an einen
+                    Analysedienst. Die Auswahl und der Zähler sind auf die Sitzung des Tabs begrenzt.</p>
+                <p>Du kannst deine Einwilligung jederzeit für die Zukunft widerrufen. Öffne dazu die
+                    Cookie-Einstellungen und wähle „Optionale Analyse ablehnen“. Dadurch wird der Zähler gelöscht.</p>
+            </section>
+
+            <section aria-labelledby="schrift-und-medien">
+                <h2 id="schrift-und-medien">Schrift und Medien</h2>
+                <p>Wir laden Inter, Grafiken und Audiodateien von derselben Website. Für diese Inhalte
+                    erfolgt kein Aufruf externer Schrift- oder Medienserver.</p>
+            </section>
+
+            <section aria-labelledby="datenschutzrechte">
+                <h2 id="datenschutzrechte">Deine Rechte</h2>
+                <p>Du kannst nach Maßgabe der DSGVO Auskunft, Berichtigung, Löschung, Einschränkung
+                    der Verarbeitung oder Datenübertragbarkeit verlangen. Wenn eine Verarbeitung auf
+                    einem berechtigten Interesse beruht, kannst du aus Gründen, die sich aus deiner
+                    besonderen Situation ergeben, Widerspruch einlegen.</p>
+                <p>Du hast das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren.
+                    In Österreich ist das die <a href="https://dsb.gv.at/eingabe-an-die-dsb/beschwerde">Österreichische Datenschutzbehörde</a>.</p>
+            </section>
+        </div>
+    </div>
 
 </main>
 
@@ -71,7 +162,7 @@
             <h2>Rechtliches</h2>
             <ul>
                 <li><a href="imprint.html">Impressum</a></li>
-                <li><a href="privacy.html">Datenschutzerklärung</a></li>
+                <li><a href="privacy.html" aria-current="page">Datenschutzerklärung</a></li>
                 <li><a href="license.html">Softwarelizenz</a></li>
                 <li><a href="accessibility.html">Barrierefreiheit</a></li>
             </ul>
@@ -89,7 +180,7 @@
 
     <div class="footer-bottom">
         <p>&copy; 2026 Lomalia</p>
-        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+        <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
     </div>
 
 </footer>

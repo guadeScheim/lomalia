@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Impressum - Lomalia</title>
+    <title>Impressum – Lomalia</title>
 
+    <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
     <nav aria-label="Hauptnavigation">
 
-        <a class="logo" href="index.html">lomalia.</a>
+        <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
         <ul class="nav-links">
             <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
             <li><a href="index.html#preise">Preise</a></li>
             <li><a href="about.html">Über uns</a></li>
             <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="cart.html">Warenkorb</a></li>
         </ul>
 
         <a class="button-primary nav-cta"
@@ -37,13 +39,102 @@
     </nav>
 </header>
 
-<main id="main-content" class="content-page" tabindex="-1">
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
 
-    <h1>Impressum</h1>
 
-    <p>Diese Seite befindet sich derzeit im Aufbau.</p>
+<main id="main-content" class="content-page legal-page legal-hub" tabindex="-1">
 
-    <a href="index.html">Zurück zur Startseite</a>
+    <div class="legal-heading">
+        <h1>Impressum</h1>
+    </div>
+    <div class="legal-layout">
+        <nav class="legal-nav" aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="imprint.html" aria-current="page">Impressum</a></li>
+                <li><a href="privacy.html">Datenschutzerklärung</a></li>
+                <li><a href="license.html">Lizenzbedingungen</a></li>
+                <li><a href="accessibility.html">Barrierefreiheit</a></li>
+                <li><a href="media.html">Mediennachweise</a></li>
+            </ul>
+        </nav>
+        <div class="legal-content">
+            <section aria-labelledby="unternehmen">
+                <h2 id="unternehmen">Anbieter und Geschäftsanschrift</h2>
+                <address>
+                    <strong>Lomalia Software GmbH</strong><br>
+                    Musterweg 12<br>
+                    1040 Wien<br>
+                    Österreich
+                </address>
+                <dl class="company-details">
+                    <dt>Rechtsform</dt>
+                    <dd>Gesellschaft mit beschränkter Haftung</dd>
+                    <dt>Sitz</dt>
+                    <dd>Wien, Österreich</dd>
+                    <dt>Geschäftsführung</dt>
+                    <dd>Clemens Bartunek</dd>
+                    <dt>Unternehmensgegenstand</dt>
+                    <dd>Entwicklung und Vertrieb von Lern- und Produktivitätssoftware</dd>
+                </dl>
+            </section>
+
+            <section aria-labelledby="kontakt">
+                <h2 id="kontakt">Kontakt</h2>
+                <p>E-Mail: kontakt@lomalia.example<br>
+                    <a href="contact.html">Kontaktformular</a></p>
+            </section>
+
+            <section aria-labelledby="register-und-gewerbe">
+                <h2 id="register-und-gewerbe">Register- und Gewerbeangaben</h2>
+                <dl class="company-details">
+                    <dt>Firmenbuchnummer</dt>
+                    <dd>FN 748361 z <small>(fiktiv)</small></dd>
+                    <dt>Firmenbuchgericht</dt>
+                    <dd>Handelsgericht Wien (für den vorgesehenen Sitz)</dd>
+                    <dt>UID-Nummer</dt>
+                    <dd>ATU63827415 <small>(fiktiv)</small></dd>
+                    <dt>Gewerbe</dt>
+                    <dd>Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik</dd>
+                    <dt>Gewerbebehörde</dt>
+                    <dd><a href="https://www.wien.gv.at/kontakt/mba0405">Magistratisches Bezirksamt für den 4. und 5. Bezirk</a></dd>
+                    <dt>Kammerzuordnung</dt>
+                    <dd>Wirtschaftskammer Wien, Fachgruppe UBIT, Berufsgruppe Informationstechnologie</dd>
+                </dl>
+            </section>
+
+            <section aria-labelledby="offenlegung">
+                <h2 id="offenlegung">Offenlegung nach § 25 Mediengesetz</h2>
+                <p>Medieninhaberin und Herausgeberin ist die Lomalia Software GmbH mit Sitz in Wien.</p>
+                <p><strong>Grundlegende Richtung:</strong> Information über Lern- und Produktivitätssoftware
+                    sowie Präsentation und Vertrieb der Lomalia-Desktop-App.</p>
+            </section>
+
+            <section aria-labelledby="rechtsgrundlagen">
+                <h2 id="rechtsgrundlagen">Rechtsgrundlagen</h2>
+                <ul class="legal-references">
+                    <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10000719&amp;Paragraf=24">§ 24 Mediengesetz · Impressum</a></li>
+                    <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10000719&amp;Paragraf=25">§ 25 Mediengesetz · Offenlegung</a></li>
+                    <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20001703&amp;Paragraf=5">§ 5 E-Commerce-Gesetz · Anbieterinformationen</a></li>
+                    <li><a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10007517">Gewerbeordnung 1994</a></li>
+                </ul>
+            </section>
+
+            <p class="legal-note"><small>Firma, Anschrift und Kontaktadresse gehören zum Lehrprojekt. Die Gewerbe- und Kammerangaben zeigen die vorgesehene Zuordnung.
+                <a href="documentation.html">Projektdokumentation</a>.</small></p>
+        </div>
+    </div>
 
 </main>
 
@@ -70,7 +161,7 @@
         <div class="footer-column">
             <h2>Rechtliches</h2>
             <ul>
-                <li><a href="imprint.html">Impressum</a></li>
+                <li><a href="imprint.html" aria-current="page">Impressum</a></li>
                 <li><a href="privacy.html">Datenschutzerklärung</a></li>
                 <li><a href="license.html">Softwarelizenz</a></li>
                 <li><a href="accessibility.html">Barrierefreiheit</a></li>
@@ -89,7 +180,7 @@
 
     <div class="footer-bottom">
         <p>&copy; 2026 Lomalia</p>
-        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+        <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
     </div>
 
 </footer>

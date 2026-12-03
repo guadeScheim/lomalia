@@ -5,8 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Kontakt - Lomalia</title>
+  <title>Kontakt – Lomalia</title>
 
+  <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
   <nav aria-label="Hauptnavigation">
 
-    <a class="logo" href="index.html">lomalia.</a>
+    <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
     <ul class="nav-links">
       <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
       <li><a href="index.html#preise">Preise</a></li>
       <li><a href="about.html">Über uns</a></li>
       <li><a href="contact.html" aria-current="page">Kontakt</a></li>
+      <li><a href="cart.html">Warenkorb</a></li>
     </ul>
 
     <a class="button-primary nav-cta"
@@ -37,13 +39,62 @@
   </nav>
 </header>
 
-<main id="main-content" class="content-page" tabindex="-1">
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
+
+
+<main id="main-content" class="content-page contact-page" tabindex="-1">
 
   <h1>Kontakt</h1>
 
-  <p>Diese Seite befindet sich derzeit im Aufbau.</p>
+  <p class="page-intro">Fragen zu Lomalia, zur Installation oder zu deiner Lizenz?</p>
+  <div class="contact-layout">
+    <section class="contact-profile" aria-labelledby="kontakt-unternehmen">
+      <h2 id="kontakt-unternehmen">Lomalia Software GmbH</h2>
+      <p>Wien, Österreich</p>
+      <p><a href="imprint.html">Unternehmensangaben</a></p>
+      <p><a href="privacy.html#kontaktverarbeitung">Datenschutz bei Anfragen</a></p>
+    </section>
+    <section class="contact-message" aria-labelledby="nachricht">
+      <h2 id="nachricht">Anfrage schreiben</h2>
+      <p id="kontakt-hinweis">Verwende bitte Beispieldaten. Das Formular speichert und versendet keine Nachrichten.</p>
 
-  <a href="index.html">Zurück zur Startseite</a>
+      <noscript><p>Zum Testen des Formulars muss JavaScript aktiviert sein.</p></noscript>
+      <button class="button-secondary demo-fill" type="button" data-fill-contact hidden>
+        Beispielanfrage einfügen
+      </button>
+      <form class="shop-form" data-contact-form aria-describedby="kontakt-hinweis">
+        <label for="kontakt-email">E-Mail-Adresse</label>
+        <input id="kontakt-email" type="email" autocomplete="off" required>
+        <label for="kontakt-thema">Thema</label>
+        <select id="kontakt-thema" required>
+          <option value="">Bitte auswählen</option>
+          <option>Produkt und Installation</option>
+          <option>Bestellung und Lizenz</option>
+          <option>Barrierefreiheit</option>
+          <option>Datenschutz</option>
+          <option>Sonstiges</option>
+        </select>
+        <label for="kontakt-nachricht">Nachricht</label>
+        <textarea id="kontakt-nachricht" rows="5" required></textarea>
+        <button class="button-primary" type="submit" disabled>Anfrage testen</button>
+      </form>
+      <p class="shop-feedback" data-contact-result tabindex="-1" hidden>
+        Deine Testanfrage ist abgeschlossen. Es wurde keine Nachricht versendet.
+      </p>
+    </section>
+  </div>
 
 </main>
 
@@ -89,7 +140,7 @@
 
   <div class="footer-bottom">
     <p>&copy; 2026 Lomalia</p>
-    <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+    <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
   </div>
 
 </footer>

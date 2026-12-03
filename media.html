@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Medien und Lizenzen - Lomalia</title>
+    <title>Medien- und Lizenznachweise – Lomalia</title>
 
+    <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
     <nav aria-label="Hauptnavigation">
 
-        <a class="logo" href="index.html">lomalia.</a>
+        <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
         <ul class="nav-links">
             <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
             <li><a href="index.html#preise">Preise</a></li>
             <li><a href="about.html">Über uns</a></li>
             <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="cart.html">Warenkorb</a></li>
         </ul>
 
         <a class="button-primary nav-cta"
@@ -37,13 +39,101 @@
     </nav>
 </header>
 
-<main id="main-content" class="content-page" tabindex="-1">
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
 
-    <h1>Medien- und Lizenznachweise</h1>
 
-    <p>Diese Seite befindet sich derzeit im Aufbau.</p>
+<main id="main-content" class="content-page legal-page legal-hub" tabindex="-1">
 
-    <a href="index.html">Zurück zur Startseite</a>
+    <div class="legal-heading">
+        <h1>Medien- und Lizenznachweise</h1>
+    </div>
+    <div class="legal-layout">
+        <nav class="legal-nav" aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="imprint.html">Impressum</a></li>
+                <li><a href="privacy.html">Datenschutzerklärung</a></li>
+                <li><a href="license.html">Lizenzbedingungen</a></li>
+                <li><a href="accessibility.html">Barrierefreiheit</a></li>
+                <li><a href="media.html" aria-current="page">Mediennachweise</a></li>
+            </ul>
+        </nav>
+        <div class="legal-content">
+            <p>Hier findest du die Herkunft und Nutzungsgrundlagen der auf Lomalia verwendeten
+                Grafiken, der Klangmarke, der Schrift und der Website-Inhalte.</p>
+
+            <section aria-labelledby="projektmedien">
+                <h2 id="projektmedien">Grafiken, Audio und Website-Inhalte</h2>
+                <p>Die hier als neu beschriebenen Medien wurden am 3. Dezember 2026 mit OpenAI Codex erstellt.</p>
+                <dl class="media-register">
+                    <dt>Bildmarke</dt>
+                    <dd><a href="assets/media/lomalia-bildmarke.svg">Gefaltetes L als SVG</a>.
+                        Codex erzeugte die Geometrie aus SVG-Pfaden. Verwendung im Webshop-Kopf und auf „Über uns“.</dd>
+                    <dt>Funktionssymbole</dt>
+                    <dd>Sechs mit Codex gezeichnete Linien-Icons für die Karten der Startseite.
+                        <a href="assets/media/icon-lernplanung.svg">Lernplanung</a>,
+                        <a href="assets/media/icon-aufgaben.svg">Aufgaben</a>,
+                        <a href="assets/media/icon-fortschritt.svg">Fortschritt</a>,
+                        <a href="assets/media/icon-notizen.svg">Notizen</a>,
+                        <a href="assets/media/icon-fokus.svg">Fokus-Timer</a> und
+                        <a href="assets/media/icon-pruefung.svg">Prüfungsvorbereitung</a>.</dd>
+                    <dt>Produktillustration und Dashboard</dt>
+                    <dd><a href="assets/media/lernablauf.svg">Lernablauf als SVG</a>.
+                        Codex erzeugte Kalender, Timer und Diagramm als Konzeptgrafik.
+                        Das HTML-Dashboard und seine fiktiven Beispieldaten stammen aus dem Projektbestand.</dd>
+                    <dt>Klangmarke</dt>
+                    <dd><a href="assets/media/lomalia-klangmarke.wav">Tonfolge als WAV</a>.
+                        Codex entwarf die vier Töne und erzeugte sie mit einer digitalen Sinussynthese
+                        in Python. Es wurden keine Samples, Musikaufnahmen oder Stimmen übernommen.</dd>
+                    <dt>Texte und Quellcode</dt>
+                    <dd>Codex ergänzte die Texte und die Integration in HTML und CSS auf Basis des bestehenden Projektstands.
+                        Die neuen SVGs verwenden keine übernommenen Vorlagen oder Icon-Bibliotheken.</dd>
+                </dl>
+
+                <h3>Nutzungsgrundlage und Schutzfähigkeit</h3>
+                <p>Die erzeugten Inhalte werden im Rahmen des Lehrprojekts verwendet. Soweit die europäischen
+                    OpenAI-Nutzungsbedingungen anwendbar sind, überträgt OpenAI im Verhältnis zur nutzenden Person
+                    etwaige eigene Rechte am Output im gesetzlich zulässigen Umfang. Die Bedingungen weisen darauf
+                    hin, dass andere Personen ähnliche Ausgaben erhalten können. Rechte Dritter bleiben zu beachten.
+                    <a href="https://openai.com/policies/eu-terms-of-use/">OpenAI-Nutzungsbedingungen für Europa</a>.</p>
+                <p>Ob ein konkretes Ergebnis österreichischen Urheberrechtsschutz genießt, hängt von einer
+                    eigentümlichen geistigen Schöpfung nach § 1 UrhG ab. Die KI-Erzeugung allein begründet
+                    keinen Schutzanspruch. Für die Projektmedien wird keine gesonderte offene Lizenz erklärt.
+                    <a href="https://www.ris.bka.gv.at/eli/bgbl/1936/111/P1/NOR12024402">§ 1 UrhG im RIS</a>.</p>
+            </section>
+
+            <section aria-labelledby="fremdmaterial">
+                <h2 id="fremdmaterial">Schriftart und vorhandene Prüfbelege</h2>
+                <dl class="media-register">
+                    <dt>Inter, Version 4.1</dt>
+                    <dd>© 2016 The Inter Project Authors. Die unveränderte variable WOFF2-Datei
+                        wird lokal ausgeliefert. Die SIL Open Font License 1.1 erlaubt die
+                        Einbettung und Weitergabe der Schrift unter ihren Bedingungen.
+                        <a href="https://github.com/rsms/inter/tree/v4.1/docs/font-files">Originalquelle</a> und
+                        <a href="assets/fonts/inter/OFL.txt">vollständiger Lizenztext</a>.</dd>
+                    <dt>Ansichten der Website aus den Barrierefreiheitstests</dt>
+                    <dd>Eigene Bildschirmaufnahmen der Lomalia-Website bei 320 CSS-Pixeln und 200 Prozent Zoom.
+                        Die öffentlichen Ergebnisse von WAVE und axe DevTools sind als Text dokumentiert.
+                        <a href="documentation.html#accessibility-tests">Prüfergebnisse ansehen</a>.</dd>
+                    <dt>TMview-Filterausschnitt zur Bildmarke</dt>
+                    <dd>Screenshot des tatsächlich verwendeten TMview-Suchfilters mit der eigenen Lomalia-Bildmarke.
+                        Der Ausschnitt dokumentiert die Suche und zeigt die Bedienoberfläche von TMview.
+                        <a href="documentation.html#bildmarkenrecherche">Filterbeleg ansehen</a>.</dd>
+                </dl>
+            </section>
+        </div>
+    </div>
 
 </main>
 
@@ -81,7 +171,7 @@
             <h2>Informationen</h2>
             <ul>
                 <li><a href="documentation.html">Projektdokumentation</a></li>
-                <li><a href="media.html">Medien- und Lizenznachweise</a></li>
+                <li><a href="media.html" aria-current="page">Medien- und Lizenznachweise</a></li>
             </ul>
         </div>
 
@@ -89,7 +179,7 @@
 
     <div class="footer-bottom">
         <p>&copy; 2026 Lomalia</p>
-        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+        <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
     </div>
 
 </footer>

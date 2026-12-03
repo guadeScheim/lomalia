@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Barrierefreiheit - Lomalia</title>
+    <title>Barrierefreiheitserklärung – Lomalia</title>
 
+    <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -19,7 +20,7 @@
 <header>
     <nav aria-label="Hauptnavigation">
 
-        <a class="logo" href="index.html">lomalia.</a>
+        <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
 
         <ul class="nav-links">
             <li><a href="index.html">Startseite</a></li>
@@ -27,6 +28,7 @@
             <li><a href="index.html#preise">Preise</a></li>
             <li><a href="about.html">Über uns</a></li>
             <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="cart.html">Warenkorb</a></li>
         </ul>
 
         <a class="button-primary nav-cta"
@@ -37,73 +39,99 @@
     </nav>
 </header>
 
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
 
-<main id="main-content" class="content-page" tabindex="-1">
 
-    <h1>Barrierefreiheitserklärung</h1>
 
-    <p>
-        Lomalia hat das Ziel, den Webshop für möglichst alle Menschen
-        zugänglich und benutzbar zu gestalten. Bei der Entwicklung
-        der Website werden daher die Web Content Accessibility
-        Guidelines (WCAG) 2.2 auf Konformitätsstufe AA berücksichtigt.
-    </p>
+<main id="main-content" class="content-page legal-page legal-hub" tabindex="-1">
 
-    <h2>Stand der Barrierefreiheit</h2>
+    <div class="legal-heading">
+        <h1>Barrierefreiheitserklärung</h1>
+    </div>
+    <div class="legal-layout">
+        <nav class="legal-nav" aria-label="Rechtliche Informationen">
+            <ul>
+                <li><a href="imprint.html">Impressum</a></li>
+                <li><a href="privacy.html">Datenschutzerklärung</a></li>
+                <li><a href="license.html">Lizenzbedingungen</a></li>
+                <li><a href="accessibility.html" aria-current="page">Barrierefreiheit</a></li>
+                <li><a href="media.html">Mediennachweise</a></li>
+            </ul>
+        </nav>
+        <div class="legal-content">
+            <p>
+                Lomalia hat das Ziel, den Webshop für möglichst alle Menschen
+                zugänglich und benutzbar zu gestalten. Bei der Entwicklung
+                der Website werden daher die Web Content Accessibility
+                Guidelines (WCAG) 2.2 auf Konformitätsstufe AA berücksichtigt.
+            </p>
 
-    <p>
-        Die Website befindet sich derzeit in Entwicklung.
-        Bei den bisherigen automatisierten und manuellen Tests
-        der Startseite wurden keine eindeutigen Verstöße gegen
-        die überprüften Anforderungen festgestellt.
-        Eine abschließende Prüfung der gesamten Website steht
-        noch aus.
-    </p>
+            <h2>Stand der Barrierefreiheit</h2>
 
-    <h2>Umgesetzte Maßnahmen</h2>
+            <p>
+                Am 3. Dezember 2026 wurden alle zehn Seiten in Safari bei 320 und 1024 CSS-Pixeln
+                geprüft. In den geprüften Ansichten trat kein horizontaler Überlauf auf und axe-core
+                meldete für die aktivierten WCAG-A- und AA-Regeln keine Verstöße.
+                Die vollständige manuelle Prüfung aller Kriterien und Bedienzustände steht noch aus.
+            </p>
 
-    <ul>
-        <li>Kontrastreiche und gut lesbare Farbgestaltung</li>
-        <li>Bedienbarkeit über die Tastatur</li>
-        <li>Sichtbare Fokusmarkierungen</li>
-        <li>Sprunglink zum Hauptinhalt</li>
-        <li>Logische Überschriftenstruktur</li>
-        <li>Semantische HTML-Elemente</li>
-        <li>Responsive Darstellung auf unterschiedlichen Geräten</li>
-        <li>Vergrößerbare Texte und flexible Layouts</li>
-        <li>Textliche Beschreibung des Diagramms für Screenreader</li>
-    </ul>
+            <h2>Umgesetzte Maßnahmen</h2>
 
-    <h2>Überprüfung der Barrierefreiheit</h2>
+            <ul>
+                <li>Kontrastreiche und gut lesbare Farbgestaltung</li>
+                <li>Bedienbarkeit über die Tastatur</li>
+                <li>Sichtbare Fokusmarkierungen</li>
+                <li>Sprunglink zum Hauptinhalt</li>
+                <li>Logische Überschriftenstruktur</li>
+                <li>Semantische HTML-Elemente</li>
+                <li>Responsive Darstellung auf unterschiedlichen Geräten</li>
+                <li>Vergrößerbare Texte und flexible Layouts</li>
+                <li>Textliche Beschreibung des Diagramms für Screenreader</li>
+            </ul>
 
-    <p>
-        Die Überprüfung erfolgt durch eine Kombination aus
-        automatisierten und manuellen Tests. Hierfür werden
-        WAVE, axe DevTools und der Screenreader VoiceOver
-        verwendet.
-    </p>
+            <h2>Überprüfung der Barrierefreiheit</h2>
 
-    <p>
-        Weitere Informationen zu den durchgeführten Tests
-        befinden sich in der
-        <a href="documentation.html">Projektdokumentation</a>.
-    </p>
+            <p>
+                Die Überprüfung erfolgt durch eine Kombination aus
+                automatisierten und manuellen Tests. Hierfür werden
+                WAVE, axe DevTools und der Screenreader VoiceOver
+                verwendet.
+            </p>
 
-    <h2>Feedback und Kontakt</h2>
+            <p>
+                Weitere Informationen zu den durchgeführten Tests
+                befinden sich in der
+                <a href="documentation.html">Projektdokumentation</a>.
+            </p>
 
-    <p>
-        Sollten bei der Nutzung der Website Probleme mit der
-        Barrierefreiheit auftreten, können diese über die
-        <a href="contact.html">Kontaktseite</a> gemeldet werden.
-    </p>
+            <h2>Feedback und Kontakt</h2>
 
-    <h2>Erstellung dieser Erklärung</h2>
+            <p>
+                Auf der <a href="contact.html">Kontaktseite</a> kannst du den Ablauf einer
+                Anfrage zur Barrierefreiheit ausprobieren. Das Formular versendet keine Nachrichten.
+            </p>
 
-    <p>
-        Diese Erklärung wurde am
-        <time datetime="2026-12-01">01.12.2026</time>
-        erstellt.
-    </p>
+            <h2>Erstellung dieser Erklärung</h2>
+
+            <p>
+                Diese Erklärung wurde am
+                <time datetime="2026-12-01">01.12.2026</time>
+                erstellt.
+            </p>
+        </div>
+    </div>
 
 </main>
 
@@ -150,7 +178,7 @@
 
     <div class="footer-bottom">
         <p>&copy; 2026 Lomalia</p>
-        <p>Fiktiver Webshop im Rahmen eines Universitätsprojekts.</p>
+        <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
     </div>
 
 </footer>

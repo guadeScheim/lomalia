@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Warenkorb – Lomalia</title>
+
+  <link rel="icon" href="assets/media/lomalia-bildmarke.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">
+  Zum Hauptinhalt springen
+</a>
+
+<header>
+  <nav aria-label="Hauptnavigation">
+
+    <a class="logo" href="index.html"><img src="assets/media/lomalia-bildmarke.svg" alt="" width="32" height="32">lomalia.</a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Startseite</a></li>
+      <li><a href="index.html#funktionen">Funktionen</a></li>
+      <li><a href="index.html#preise">Preise</a></li>
+      <li><a href="about.html">Über uns</a></li>
+      <li><a href="contact.html">Kontakt</a></li>
+      <li><a href="cart.html" aria-current="page">Warenkorb</a></li>
+    </ul>
+
+    <a class="button-primary nav-cta"
+       href="index.html#preise">
+      Lomalia kaufen
+    </a>
+
+  </nav>
+</header>
+
+<aside class="privacy-banner" aria-labelledby="privacy-banner-title" hidden>
+    <div class="privacy-banner-content">
+        <h2 id="privacy-banner-title" tabindex="-1">Cookies und Browser-Speicher</h2>
+        <p>Der Shop merkt sich deinen Warenkorb in diesem Tab. Wenn du zustimmst, zählt Lomalia
+            zusätzlich die Seitenaufrufe in diesem Tab. Der Zähler bleibt in deinem Browser.
+            <a href="privacy.html#cookies">Details zum Datenschutz</a>.</p>
+        <p data-consent-status hidden></p>
+        <div class="privacy-banner-actions">
+            <button class="button-secondary" type="button" data-consent-choice="no">Optionale Analyse ablehnen</button>
+            <button class="button-secondary" type="button" data-consent-choice="yes">Optionale Analyse erlauben</button>
+        </div>
+    </div>
+</aside>
+
+
+<main id="main-content" class="content-page cart-page" tabindex="-1">
+
+  <h1>Warenkorb</h1>
+  <p id="bestell-hinweis">Du kannst den Kaufablauf mit Beispieldaten durchspielen. Deine Angaben bleiben im Browser.
+    Es wird keine Zahlung ausgelöst und keine Lizenz ausgestellt.</p>
+  <noscript><p>Zum Testen des Warenkorbs muss JavaScript aktiviert sein.</p></noscript>
+
+  <section data-cart-empty aria-labelledby="warenkorb-leer" hidden>
+    <h2 id="warenkorb-leer" tabindex="-1">Dein Warenkorb ist leer</h2>
+    <p><a href="index.html#preise">Zum Lizenzangebot</a></p>
+  </section>
+
+  <div class="checkout-layout" data-cart-filled hidden>
+    <section class="shop-summary" aria-labelledby="bestelluebersicht">
+      <h2 id="bestelluebersicht">Bestellübersicht</h2>
+      <p class="cart-product"><strong>Lomalia für Desktop</strong><br>1 Lizenz · Windows und macOS</p>
+      <div class="cart-total"><span>Gesamt</span><strong>29,90 €</strong></div>
+      <p class="legal-note">Einmalig, inkl. gesetzlicher Umsatzsteuer.</p>
+      <button class="button-secondary" type="button" data-cart-remove>Lomalia entfernen</button>
+    </section>
+
+    <section aria-labelledby="rechnungsdaten">
+      <h2 id="rechnungsdaten">Rechnungsdaten</h2>
+      <button class="button-secondary demo-fill" type="button" data-fill-order hidden>
+        Beispieldaten einfügen
+      </button>
+      <form class="shop-form" data-order-form aria-describedby="bestell-hinweis">
+        <label for="bestellname">Vor- und Nachname</label>
+        <input id="bestellname" autocomplete="off" required>
+        <label for="bestellmail">E-Mail-Adresse</label>
+        <input id="bestellmail" type="email" autocomplete="off" required>
+        <label for="bestellanschrift">Straße und Hausnummer</label>
+        <input id="bestellanschrift" autocomplete="off" required>
+        <label for="bestellort">Postleitzahl, Ort und Land</label>
+        <input id="bestellort" autocomplete="off" required>
+        <p><a href="license.html">Softwarelizenz</a> und <a href="privacy.html">Datenschutzerklärung</a></p>
+        <button class="button-primary" type="submit" disabled>Testbestellung abschließen</button>
+      </form>
+    </section>
+  </div>
+
+  <section class="shop-feedback" data-order-result aria-labelledby="bestellung-fertig" hidden>
+    <h2 id="bestellung-fertig" tabindex="-1">Testbestellung abgeschlossen</h2>
+    <p>Dein Warenkorb wurde geleert. Es wurde kein Kauf ausgelöst und keine E-Mail versendet.</p>
+    <p><a href="index.html">Zurück zur Startseite</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <a class="logo" href="index.html">lomalia.</a>
+      <p>Weniger Chaos. Mehr Fokus.</p>
+      <p>Dein digitaler Lernbegleiter.</p>
+    </div>
+
+    <div class="footer-column">
+      <h2>Produkt</h2>
+      <ul>
+        <li><a href="index.html#funktionen">Funktionen</a></li>
+        <li><a href="index.html#preise">Preise</a></li>
+        <li><a href="about.html">Über Lomalia</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h2>Rechtliches</h2>
+      <ul>
+        <li><a href="imprint.html">Impressum</a></li>
+        <li><a href="privacy.html">Datenschutzerklärung</a></li>
+        <li><a href="license.html">Softwarelizenz</a></li>
+        <li><a href="accessibility.html">Barrierefreiheit</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h2>Informationen</h2>
+      <ul>
+        <li><a href="documentation.html">Projektdokumentation</a></li>
+        <li><a href="media.html">Medien- und Lizenznachweise</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Lomalia</p>
+    <p><a href="privacy.html#cookies" data-consent-settings>Cookie-Einstellungen</a></p>
+  </div>
+
+</footer>
+
+</body>
+</html>
